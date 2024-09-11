@@ -2,4 +2,4 @@
 
 ## CV
 
-* **Nombre**:Joanthan Fisher
+* **Nombre:** Joanthan Fisher
