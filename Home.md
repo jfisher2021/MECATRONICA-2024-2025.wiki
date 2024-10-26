@@ -19,5 +19,6 @@ Después de seguir la wiki y ver los tutoriales de youtube, me puse ha hacer una
 
 ### Haciendo una tartita 
 
-![image](https://github.com/user-attachments/assets/c9c60c48-45d5-4ac3-814d-029fe2e971d1)
+Despues de un rato he hecho esta tarta con mermelada y un glaseado de naranja 
+![image](https://github.com/user-attachments/assets/08bc534d-8e08-41a7-a441-0d5e10b7082d)
 
