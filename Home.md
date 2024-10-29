@@ -22,3 +22,13 @@ Después de seguir la wiki y ver los tutoriales de youtube, me puse ha hacer una
 Despues de un rato he hecho esta tarta con mermelada y un glaseado de naranja 
 ![image](https://github.com/user-attachments/assets/08bc534d-8e08-41a7-a441-0d5e10b7082d)
 
+### Estampado con Cruces
+
+Hoy estaba diseñando una tabla para pasar los cables del servo al arduino y pensé en hacer una tabla con estampado de cruces. 
+Tarde un buen rato en hacerlo pero la verdad que estoy contento con el resultado. 
+![image](https://github.com/user-attachments/assets/5c650c13-0b75-42ed-bbfe-9482b999c5a6)
+![image](https://github.com/user-attachments/assets/8a90d9fe-9469-428f-8b99-426e0ca84fdb)
+
+
+
+
