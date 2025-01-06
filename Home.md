@@ -32,6 +32,24 @@ Tarde un buen rato en hacerlo pero la verdad que estoy contento con el resultado
 ![image](https://github.com/user-attachments/assets/8a90d9fe-9469-428f-8b99-426e0ca84fdb)
 
 
+### Acotando
+
+Aprendimos a acotar y ha hacer planos.
+
+![Captura desde 2024-12-03 23-04-05](https://github.com/user-attachments/assets/078c1f24-e0e8-4f7d-b43e-d57a5dea5fc0)
+
+Hize un plano de nustro robot quedando asi: 
+
+![Captura desde 2024-12-11 21-23-15](https://github.com/user-attachments/assets/a3afb17f-2aba-4298-b519-069935394cd2)
+
+### Nuestra Criatura
+
+Junto con unos compañeros diseñamos y fabricamos EXTINTRONICS: 
+
+![Captura desde 2024-12-09 22-44-02](https://github.com/user-attachments/assets/8b82db41-6250-48a4-9d72-57b465c18cf6)
+![Captura desde 2024-12-09 22-43-50](https://github.com/user-attachments/assets/dbe61df6-4319-4696-a34c-a813c681355b)
+
+
 ## FPGAs Libres
 
 En clase tambien dimos como diseñar placas FPGA con la plataforma de KiCad 
